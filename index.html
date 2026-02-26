@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>FapCod | Creative Engineering & 3D Design</title>
+
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Design Tokens & Global Styles -->
+    <link rel="stylesheet" href="css/global.css">
+
+    <!-- Three.js Import Map -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-[#0a1111] font-display text-slate-100 overflow-x-hidden">
+
+    <!-- Persistence: 3D Canvas Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- SPA Root Container -->
+    <main id="app">
+        <div class="flex h-screen items-center justify-center">
+            <div class="flex flex-col items-center gap-4">
+                <div class="w-12 h-12 border-2 border-primary border-t-transparent rounded-full animate-spin"></div>
+                <p class="text-primary font-bold tracking-[0.2em] animate-pulse">LOADING EXPERIENCE</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Persistent Navigation -->
+    <nav id="main-nav">
+        <a class="nav-link" href="#Home" data-view="Home">
+            <span class="material-symbols-outlined">home</span>
+        </a>
+        <a class="nav-link" href="#Proyectos" data-view="Proyectos">
+            <span class="material-symbols-outlined">work</span>
+        </a>
+        <a class="nav-link" href="#Experiencia" data-view="Experiencia">
+            <span class="material-symbols-outlined">timeline</span>
+        </a>
+        <a class="nav-link" href="#StackTecnologico" data-view="StackTecnologico">
+            <span class="material-symbols-outlined">category</span>
+        </a>
+        <a class="nav-link" href="#Contacto" data-view="Contacto">
+            <span class="material-symbols-outlined">person</span>
+        </a>
+    </nav>
+
+    <!-- App Entry Point -->
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

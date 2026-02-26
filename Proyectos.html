@@ -1,0 +1,29 @@
+<main>
+    <div class="section-container py-20">
+
+        <!-- Header de Sección -->
+        <div class="mb-12 text-center md:text-left animate-slide-up">
+            <div class="badge-pill mb-4 uppercase tracking-[0.2em] font-bold">PORTFOLIO</div>
+            <h2 class="text-4xl md:text-7xl font-black text-white tracking-tighter mb-4">
+                Proyectos<span class="text-primary"> GitHub</span>
+            </h2>
+            <p class="text-slate-400 text-base md:text-lg max-w-2xl mx-auto md:mx-0">
+                Extrayendo repositorios reales desde mi perfil oficial. Ingeniería de software, pipelines de datos y
+                experimentos 3D.
+            </p>
+            <div class="w-24 h-1 bg-primary mt-6 mx-auto md:mx-0"></div>
+        </div>
+
+        <!-- Contenedor Dinámico: El JS inyectará las tarjetas aquí -->
+        <div id="github-projects-grid" class="projects-grid min-h-[400px]">
+            <!-- Skeleton Loaders se inyectarán aquí inicialmente -->
+            <div class="col-span-full flex flex-col items-center justify-center py-20 opacity-40">
+                <div class="w-12 h-12 border-2 border-primary border-t-transparent rounded-full animate-spin mb-4">
+                </div>
+                <p class="text-primary font-bold tracking-[0.3em] animate-pulse text-xs">EXTRAYENDO REPOS DE GITHUB...
+                </p>
+            </div>
+        </div>
+
+    </div>
+</main>

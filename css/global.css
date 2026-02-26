@@ -1,0 +1,377 @@
+/* Global Styles Architectural Refactor - FapCod Portfolio */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;600;700;800&display=swap');
+
+:root {
+    --primary: #13ecec;
+    --primary-glow: rgba(19, 236, 236, 0.4);
+    --bg-dark: #0a1111;
+    --card-bg: rgba(15, 23, 42, 0.6);
+    --glass-border: rgba(19, 236, 236, 0.15);
+    --text-main: #f8fafc;
+    --text-dim: #94a3b8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+.font-outfit {
+    font-family: 'Outfit', sans-serif;
+}
+
+/* 3D Background Baseline */
+#bg-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1 !important;
+    pointer-events: none;
+    outline: none;
+}
+
+/* Master Layout Grid */
+#app {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* The Professional Container Wrapper */
+.section-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 5%;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    z-index: 10;
+    pointer-events: auto;
+}
+
+/* Perfect Hero Centering */
+.hero-centered {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    min-height: 100vh;
+}
+
+@media (min-width: 1024px) {
+    .hero-centered {
+        max-width: 70%;
+        /* Focused content on desktop */
+        margin: 0 auto;
+    }
+}
+
+/* Typography Fluidity */
+.title-fluid {
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    line-height: 1.1;
+    font-weight: 900;
+}
+
+.subtitle-fluid {
+    font-size: clamp(1.1rem, 3vw, 1.8rem);
+    line-height: 1.4;
+}
+
+/* Neon Badge - Líder Técnico */
+.badge-neon {
+    padding: 8px 20px;
+    border-radius: 50px;
+    border: 1px solid var(--primary);
+    background: rgba(19, 236, 236, 0.05);
+    color: var(--primary);
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.2em;
+    box-shadow: 0 0 15px var(--primary-glow), inset 0 0 10px var(--primary-glow);
+    text-transform: uppercase;
+}
+
+/* Glassmorphism Buttons Refined */
+.btn-glass-cta {
+    padding: 18px 40px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-glass-cta:hover {
+    border-color: var(--primary);
+    box-shadow: 0 0 25px var(--primary-glow);
+    transform: translateY(-5px);
+    background: rgba(19, 236, 236, 0.08);
+}
+
+.btn-glass-primary {
+    background: var(--primary);
+    color: var(--bg-dark);
+    border: none;
+}
+
+.btn-glass-primary:hover {
+    box-shadow: 0 0 40px var(--primary-glow);
+}
+
+/* Typography & Readability */
+.readable-overlay {
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    background: rgba(10, 17, 17, 0.4);
+    border-radius: 20px;
+    padding: 2.5rem;
+    border: 1px solid var(--glass-border);
+}
+
+.text-shadow-premium {
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+/* Form Styling - Contacto */
+.form-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.input-premium {
+    width: 100%;
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(19, 236, 236, 0.2);
+    border-radius: 12px;
+    padding: 15px;
+    color: white;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.input-premium:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 15px var(--primary-glow);
+    background: rgba(15, 23, 42, 0.8);
+}
+
+/* Grid System - Proyectos */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2.5rem;
+    width: 100%;
+}
+
+.experience-list {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.experience-item p {
+    max-width: 700px;
+    line-height: 1.8;
+    color: var(--text-dim);
+}
+
+/* Component Styles */
+.badge-pill {
+    display: inline-flex;
+    padding: 6px 16px;
+    border-radius: 9999px;
+    background: rgba(19, 236, 236, 0.08);
+    border: 1px solid rgba(19, 236, 236, 0.2);
+    color: var(--primary);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+}
+
+.btn-premium {
+    padding: 16px 32px;
+    border-radius: 14px;
+    background: var(--primary);
+    color: var(--bg-dark);
+    font-weight: 800;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 20px var(--primary-glow);
+}
+
+.btn-premium:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 30px var(--primary-glow);
+}
+
+/* Desktop Specific Tweaks */
+@media (min-width: 1024px) {
+    .desktop-left-half {
+        max-width: 600px;
+        margin-left: 0;
+        text-align: left;
+    }
+
+    .section-container {
+        padding: 4rem 5%;
+    }
+}
+
+/* Utilities */
+.view-hidden {
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+}
+
+#main-nav {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+    background: rgba(15, 23, 42, 0.8);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--glass-border);
+    border-radius: 40px;
+    padding: 12px 24px;
+}
+
+/* Timeline Aesthetics */
+/* Timeline Aesthetics Refined */
+.experience-timeline {
+    position: relative;
+    padding-bottom: 2rem;
+}
+
+.timeline-track {
+    position: absolute;
+    left: 19px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom,
+            rgba(19, 236, 236, 0.5) 0%,
+            rgba(168, 85, 247, 0.3) 30%,
+            rgb(71, 85, 105, 0.1) 100%);
+    z-index: 1;
+}
+
+.dot-wrapper {
+    position: absolute;
+    left: 0;
+    top: 4px;
+    /* Lower slightly to align with first line */
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 5;
+    background: transparent;
+}
+
+.timeline-dot-outer {
+    width: 28px;
+    height: 28px;
+    border: 2.5px solid currentColor;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    background: #0a1111;
+}
+
+.timeline-dot-inner {
+    width: 8px;
+    height: 8px;
+    background-color: currentColor;
+    border-radius: 50%;
+}
+
+.dot-primary {
+    color: var(--primary);
+}
+
+.dot-purple {
+    color: #a855f7;
+}
+
+.dot-gray {
+    color: #475569;
+}
+
+.dot-glow {
+    box-shadow: 0 0 15px currentColor, inset 0 0 5px currentColor;
+}
+
+.experience-timeline .readable-overlay {
+    background: rgba(15, 23, 42, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.experience-timeline .group:hover .readable-overlay {
+    background: rgba(15, 23, 42, 0.5);
+    border-color: rgba(19, 236, 236, 0.2);
+}
+
+@keyframes slide-up {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-slide-up {
+    animation: slide-up 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+.animate-fade-in {
+    opacity: 0;
+    animation: slide-up 0.6s ease-out forwards;
+}
+
+.input-premium::placeholder {
+    color: rgba(255, 255, 255, 0.2);
+}

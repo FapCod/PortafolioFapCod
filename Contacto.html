@@ -1,0 +1,62 @@
+<main>
+    <div class="section-container">
+
+        <div class="form-container">
+            <div class="readable-overlay">
+                <!-- Header del Formulario -->
+                <div class="mb-10">
+                    <div class="badge-pill mb-4 uppercase tracking-[0.2em]">Contacto</div>
+                    <h2 class="text-4xl md:text-6xl font-black text-white mb-2 tracking-tight">Hablemos.</h2>
+                    <p class="text-slate-400 text-base leading-relaxed">
+                        ¿Tienes un proyecto, una idea o simplemente quieres saludar? <br />
+                        Envíame un mensaje y te responderé lo antes posible.
+                    </p>
+                </div>
+
+                <!-- Formulario Premium -->
+                <form id="contact-form" class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-[10px] font-bold text-primary uppercase tracking-[0.2em] ml-1">Tu
+                                Nombre</label>
+                            <input type="text" id="contact-name" placeholder="Ej. Alex Smith" class="input-premium"
+                                required>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-[10px] font-bold text-primary uppercase tracking-[0.2em] ml-1">Email
+                                Corporativo</label>
+                            <input type="email" id="contact-email" placeholder="alex@empresa.com" class="input-premium"
+                                required>
+                        </div>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-[10px] font-bold text-primary uppercase tracking-[0.2em] ml-1">Cuéntame sobre
+                            tu proyecto</label>
+                        <textarea id="contact-message" rows="5"
+                            placeholder="Contexto de tu idea, plazos o tecnologías..." class="input-premium"
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-premium w-full justify-center group">
+                        <span>ENVIAR SOLICITUD</span>
+                        <span
+                            class="material-symbols-outlined ml-2 transition-transform group-hover:translate-x-1">send</span>
+                    </button>
+                </form>
+
+                <!-- Footer Social Sutil -->
+                <div
+                    class="mt-12 pt-8 border-t border-white/5 flex flex-wrap justify-center gap-8 opacity-40 text-[10px] font-bold tracking-[0.2em]">
+                    <a href="https://www.linkedin.com/in/frankpa/" target="_blank"
+                        class="hover:text-primary transition-all uppercase">LinkedIn</a>
+                    <a href="https://github.com/FapCod" target="_blank"
+                        class="hover:text-primary transition-all uppercase">GitHub</a>
+                    <a href="mailto:frankpininwork@gmail.com"
+                        class="hover:text-primary transition-all uppercase">Email</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</main>
