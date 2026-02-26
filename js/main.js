@@ -46,7 +46,11 @@ document.addEventListener('DOMContentLoaded', () => {
             // Actualizar UI de navegación
             document.querySelectorAll('.nav-link').forEach(link => {
                 const linkView = link.getAttribute('data-view');
-                link.style.color = (linkView === viewName) ? '#13ecec' : '#64748b';
+                if (linkView === viewName) {
+                    link.classList.add('active');
+                } else {
+                    link.classList.remove('active');
+                }
             });
 
             // Iniciar fetch (Ruta corregida a PascalCase, ahora en carpeta views/)

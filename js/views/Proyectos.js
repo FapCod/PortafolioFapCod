@@ -70,24 +70,21 @@ function createProjectCard(repo, index) {
 
     div.innerHTML = `
         <a href="${url}" target="_blank" class="block h-full no-underline">
-            <div class="aspect-video relative overflow-hidden bg-gradient-to-br ${gradient}">
-                <!-- Overlay Pattern -->
-                <div class="absolute inset-0 opacity-20 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')]"></div>
-                
-                <!-- Floating Icon/Text -->
-                <div class="absolute inset-0 flex items-center justify-center">
-                    <span class="text-white/20 font-black text-6xl select-none group-hover:scale-110 transition-transform duration-700">
+            <div class="aspect-video relative overflow-hidden mesh-placeholder">
+                <!-- Fallback Text Overlay -->
+                <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                    <span class="text-white/10 font-black text-7xl select-none group-hover:scale-110 transition-transform duration-700">
                         ${language.substring(0, 2).toUpperCase()}
                     </span>
                 </div>
                 
-                <div class="absolute inset-0 bg-primary/5 group-hover:bg-transparent transition-colors z-10"></div>
+                <div class="absolute inset-0 border-b border-white/5 z-10"></div>
             </div>
             
             <div class="p-8">
                 <div class="flex justify-between items-start mb-3">
                     <span class="text-[10px] text-primary font-bold tracking-[0.3em] uppercase">${language}</span>
-                    <span class="material-symbols-outlined text-slate-600 text-sm">open_in_new</span>
+                    <span class="material-symbols-outlined text-slate-600 text-sm group-hover:text-primary transition-colors">arrow_outward</span>
                 </div>
                 
                 <h3 class="text-xl md:text-2xl font-black mb-3 text-white tracking-tight group-hover:text-primary transition-colors">
@@ -98,7 +95,7 @@ function createProjectCard(repo, index) {
                     ${description}
                 </p>
                 
-                <div class="flex items-center gap-4 opacity-40 text-[10px] font-bold">
+                <div class="flex items-center gap-4 opacity-40 text-[10px] font-bold group-hover:opacity-80 transition-opacity">
                     <div class="flex items-center gap-1">
                         <span class="material-symbols-outlined text-xs">star</span>
                         ${repo.stargazers_count}
