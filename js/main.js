@@ -49,8 +49,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 link.style.color = (linkView === viewName) ? '#13ecec' : '#64748b';
             });
 
-            // Iniciar fetch (Ruta corregida a PascalCase)
-            const response = await fetch(`./${viewName}.html`);
+            // Iniciar fetch (Ruta corregida a PascalCase, ahora en carpeta views/)
+            const response = await fetch(`./views/${viewName}.html`);
 
             // Cancelar el timer de seguridad si el fetch respondió
             clearTimeout(timeoutId);
